@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти | M-Pay Evolution</title>
+    <!-- Шрифтове -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="fade-in-page">
+
+    <!-- ГЛАВНА НАВИГАЦИЯ -->
+    <header class="main-header">
+        <div class="container header-flex">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo.png.png" alt="M-Pay Logo" class="logo-img">
+                </a>
+            </div>
+            
+            <ul class="nav-list">
+                <li><a href="index.html">Начало</a></li>
+                <li class="dropdown">
+                    <a href="technologies.html" class="dropbtn">Технологии ▼</a>
+                    <div class="dropdown-content">
+                        <a href="nfc-details.html">NFC Плащания</a>
+                        <a href="qr-details.html">QR Кодове</a>
+                        <a href="wallets-details.html">Дигитални портфейли</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="charts.html" class="dropbtn">Анализ ▼</a>
+                    <div class="dropdown-content">
+                        <a href="stats-details.html">Статистика на растежа</a>
+                        <a href="trends-details.html">Тенденции</a>
+                    </div>
+                </li>
+                <li><a href="author.html">Автор</a></li>
+                <li><a href="contact.html" class="active">Контакти</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main style="padding-top: 150px;">
+        <div class="container">
+            <header class="sub-header-center">
+                <span class="hero-badge">Get in Touch</span>
+                <h1 class="compact-title">Свържете се с <span class="gradient-text">Нас</span></h1>
+                <p class="mid-description">Имате въпроси? Изпратете запитване чрез формата за обратна връзка (Formspree API).</p>
+            </header>
+
+            <section class="contact-flex-wrapper" style="margin-top: 60px;">
+                
+                <!-- ЛЯВА ЧАСТ: FORMSPREE ФОРМА -->
+                <div class="booking-form-container">
+                    <h3 style="color: white; margin-bottom: 25px; font-family: 'Montserrat';">ИЗПРАТЕТЕ ЗАПИТВАНЕ</h3>
+                    
+                    
+                    <form id="contactForm" action="https://formspree.io/f/xgoranny" method="POST" class="neon-form">
+                        
+                        <div class="form-group">
+                            <label>Вашето Име</label>
+                            <input type="text" id="name" name="name" placeholder="напр. Кристиана Янкова" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Имейл адрес</label>
+                            <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Тема</label>
+                            <!-- FANCY CUSTOM DROPDOWN -->
+                            <div class="custom-select-wrapper" id="customSelect">
+                                <div class="custom-select-trigger">
+                                    <span>Изберете тема</span>
+                                    <div class="arrow"></div>
+                                </div>
+                                <div class="custom-options">
+                                    <span class="custom-option" data-value="Технологичен анализ">Технологичен анализ</span>
+                                    <span class="custom-option" data-value="Статистически данни">Статистически данни</span>
+                                    <span class="custom-option" data-value="Друго запитване">Друго запитване</span>
+                                </div>
+                            </div>
+                            <!-- Скрито поле, което ще изпрати избраната тема към Formspree -->
+                            <input type="hidden" name="subject" id="subject" value="">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Съобщение</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Вашето съобщение тук..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="cta-button">
+                            <span>ИЗПРАТИ СЪОБЩЕНИЕТО</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- ДЯСНА ЧАСТ: ИНФО -->
+                <div class="contact-info-sidebar">
+                    <div class="info-block">
+                        <h3 class="gold-title" style="margin-top: 0;">ЛОКАЦИЯ</h3>
+                        <p style="color: #ccc; margin-bottom: 10px;">📍 Старопрестолна професионална гимназия по икономика</p>
+                        <p style="color: #ccc; margin-bottom: 10px;">📧 krisi7301@gmail.com</p>
+                        <p style="color: #ccc;">📞 +359 88 000 0000</p>
+                    </div>
+
+                    <div class="info-block" style="margin-top: 50px;">
+    <h3 class="gold-title">ПОСЛЕДВАЙТЕ НИ</h3>
+    <div class="social-links">
+        
+        <a href="https://www.facebook.com/share/
+18erFHCukz/?mibextid=wwXIfr
+
+Facebook
+www.facebook.com
+" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/__qnkowaa_?igsh=Mmd2OTFtYnI1bHpo
+" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+    </div>
+</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ГУГЪЛ КАРТА - ЦЯЛ ЕКРАН -->
+        <section class="full-width-map">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2914.0803443119285!2d25.63875577663021!3d43.081806189198545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a92618de06b9c3%3A0xd5f26980c1f4105f!2sStaroprestolna%20Professional%20High%20School%20of%20Economics!5e0!3m2!1sen!2sbg!4v1776342985585!5m2!1sen!2sbg" 
+                width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-column">
+                <a href="index.html" class="footer-logo">
+                    <img src="images/logo.png.png" alt="M-Pay Logo" class="footer-logo-img">
+                </a>
+                <p>Съвременни решения и технически анализ на мобилните плащания.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Навигация</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Начало</a></li>
+                    <li><a href="technologies.html">Технологии</a></li>
+                    <li><a href="charts.html">Анализ</a></li>
+                    <li><a href="author.html">Автор</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Контакт</h3>
+                <p>+359 88 000 0000</p>
+                <p>krisi7301@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 M-Pay Evolution | Дипломен проект</p>
+        </div>
+    </footer>
+
+    <!-- СКРИПТОВЕ -->
+    <script src="js/validation.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            document.body.classList.add('loaded');
+        });
+    </script>
+</body>
+</html>
